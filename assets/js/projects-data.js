@@ -1,6 +1,5 @@
 /* ==========================================================================
-   ADHAM CHERKAOUI EDDEQAQI — POWERHOUSE PROJECTS DATA SOURCE OF TRUTH
-   Curated elite software systems engineered and delivered by Adham Cherkaoui (0dh4m)
+   Project list used by projects.html
    ========================================================================== */
 const projectsData = [
 
@@ -9,13 +8,13 @@ const projectsData = [
     category: "web",
     icon: "bi-film",
     gradient: "g1",
-    tag: { en: "Real-Time Web & PWA", fr: "Web Temps Réel & PWA" },
-    title: { en: "Watch Together — Synced Streaming & Mesh Voice", fr: "Watch Together — Streaming Synchronisé & Salons Vocaux" },
+    tag: { en: "Real-time web app", fr: "Application web temps réel" },
+    title: { en: "Watch Together", fr: "Watch Together" },
     desc: {
-      en: "A production-ready real-time Watch Together PWA where users watch movies and videos in perfect sub-second sync (<1.5s drift correction), talk via low-latency WebRTC mesh voice rooms, chat live, and react with floating emojis across 7 media sources.",
-      fr: "Application PWA temps réel de visionnage synchronisé à la milliseconde (<1.5s de dérive), intégrant des salons vocaux maillés à faible latence via WebRTC, chat instantané, réactions animées et prise en charge de 7 sources multimédias."
+      en: "A shared viewing room where people watch the same video, chat, and talk over WebRTC. Socket.IO keeps playback in sync and corrects clients that drift.",
+      fr: "Une salle de visionnage partagée : même vidéo, chat et voix WebRTC. Socket.IO synchronise la lecture et corrige les clients qui dérivent."
     },
-    tech: ["Node.js", "Express", "Socket.IO", "WebRTC Mesh", "SQLite", "Tailwind CSS", "PWA"],
+    tech: ["Node.js", "Express", "Socket.IO", "WebRTC", "SQLite", "Tailwind CSS"],
     demo: "demos/watch-together/index.html",
     github: "https://github.com/0dh4m/watch-together"
   },
@@ -25,13 +24,13 @@ const projectsData = [
     category: "ai",
     icon: "bi-shield-check",
     gradient: "g4",
-    tag: { en: "Cybersecurity & Web Platform", fr: "Cybersécurité & Plateforme Web" },
-    title: { en: "CyberOps Academy — Interactive Cybersecurity Platform", fr: "CyberOps Academy — Plateforme Interactive de Cybersécurité" },
+    tag: { en: "Security learning platform", fr: "Plateforme d'apprentissage sécurité" },
+    title: { en: "CyberOps Academy", fr: "CyberOps Academy" },
     desc: {
-      en: "Comprehensive interactive cybersecurity learning and training platform. Features in-browser interactive CTF challenge engines, sandboxed SQLi/XSS labs, network packet analyzers, and multi-provider AI security advisor.",
-      fr: "Plateforme interactive d'apprentissage et d'entraînement à la cybersécurité. Simulateurs CTF interactifs dans le navigateur, laboratoires SQLi/XSS, analyseur de paquets réseau et tuteur IA d'assistance."
+      en: "A study platform for security basics: 19 modules, browser exercises, a 10-question practice exam, and an optional AI helper. It runs from static files or with the PHP/MySQL backend.",
+      fr: "Une plateforme pour apprendre les bases de la sécurité : 19 modules, exercices dans le navigateur, examen d'entraînement de 10 questions et aide IA optionnelle. Fonctionne en statique ou avec le backend PHP/MySQL."
     },
-    tech: ["PHP 8", "JavaScript", "MySQL / PostgreSQL", "Multi-Provider AI", "CTF Engine", "Docker"],
+    tech: ["PHP 8", "JavaScript", "MySQL", "Docker"],
     demo: "demos/cyberops/index.html",
     github: "https://github.com/0dh4m/cyberops-academy"
   },
@@ -41,13 +40,13 @@ const projectsData = [
     category: "desktop",
     icon: "bi-egg-fried",
     gradient: "g2",
-    tag: { en: "AI Web & Desktop App", fr: "Application Web & Desktop IA" },
-    title: { en: "Happy Gym PRO — Sports Nutrition & AI (PFE)", fr: "Happy Gym PRO — Nutrition Sportive & IA (PFE)" },
+    tag: { en: "Web + desktop app", fr: "Application web + desktop" },
+    title: { en: "Happy Gym PRO", fr: "Happy Gym PRO" },
     desc: {
-      en: "End-of-Studies PFE project — Synchronized hybrid sports nutrition platform (PHP 8 Web + C# .NET WPF native Windows desktop) with Google Gemini 1.5 multimodal fridge photo ingredient recognition, automated BMR/TDEE caloric meal planning, and OpenWA WhatsApp OTP password recovery.",
-      fr: "Projet de Fin d'Études (PFE) — Solution hybride synchronisée (Web PHP 8 + Desktop natif Windows C# WPF) intégrant l'IA multimodale Gemini 1.5 pour l'analyse photo du frigo, calcul automatique BMR/TDEE et récupération de mot de passe par OTP WhatsApp (OpenWA)."
+      en: "Final-year project: a nutrition and meal-planning app with a C# WPF desktop client and a PHP 8 web version. It calculates BMR/TDEE, saves meals, reads fridge photos with Gemini, and shares plans over WhatsApp.",
+      fr: "Projet de fin d'études : une application de nutrition et de planification de repas, avec un client desktop C# WPF et une version web PHP 8. Calcul BMR/TDEE, repas enregistrés, analyse de photos de frigo avec Gemini et partage WhatsApp."
     },
-    tech: ["C# / WPF", "PHP 8", "MySQL", "Gemini 1.5 API", "Tailwind CSS", "OpenWA API"],
+    tech: ["C# / WPF", "PHP 8", "MySQL", "Gemini API", "Tailwind CSS"],
     demo: "demos/hmp/home.html",
     github: "https://github.com/0dh4m/happy-gym-pro"
   },
@@ -57,13 +56,13 @@ const projectsData = [
     category: "desktop",
     icon: "bi-soundwave",
     gradient: "g1",
-    tag: { en: "Desktop & Audio Systems", fr: "Système Audio & Desktop" },
-    title: { en: "DualAudio Sync — Low-Latency Audio Hub", fr: "DualAudio Sync — Hub Audio Faible Latence" },
+    tag: { en: "Windows audio", fr: "Audio Windows" },
+    title: { en: "DualAudio Sync", fr: "DualAudio Sync" },
     desc: {
-      en: "Advanced Windows audio synchronization suite bridging Sonos Play:1 (Wi-Fi UPnP/DLNA) and Citytek MF109099 (Bluetooth/AUX). Features Windows WASAPI loopback capture (PyAudioWPatch), millisecond-accurate circular delay line (0-3000ms), and metronome pulse test.",
-      fr: "Suite logicielle Windows de synchronisation audio de haute précision reliant Sonos Play:1 (Wi-Fi UPnP) et Citytek MF109099 (Bluetooth). Capture audio WASAPI Loopback, ligne à retard circulaire à la milliseconde et étalonnage métronomique."
+      en: "Sends one Windows audio stream to a Sonos speaker and a Bluetooth or AUX speaker at the same time. A delay setting lines up the two outputs.",
+      fr: "Envoie un même flux audio Windows vers une enceinte Sonos et une enceinte Bluetooth ou AUX en même temps. Un réglage de retard aligne les deux sorties."
     },
-    tech: ["Python", "PyAudioWPatch", "SoCo UPnP", "WASAPI", "Web Audio API", "Dark Glassmorphism"],
+    tech: ["Python", "WASAPI", "SoCo / UPnP", "Web Audio API"],
     demo: "demos/dualaudio/index.html",
     github: "https://github.com/0dh4m/dualaudio-sync"
   },
@@ -73,13 +72,13 @@ const projectsData = [
     category: "desktop",
     icon: "bi-lightbulb",
     gradient: "g2",
-    tag: { en: "Desktop & BLE Hardware", fr: "Desktop & Matériel BLE" },
-    title: { en: "DualLumi PRO v3.5 — Smart Lighting Suite", fr: "DualLumi PRO v3.5 — Contrôleur Éclairage BLE" },
+    tag: { en: "BLE lighting", fr: "Éclairage BLE" },
+    title: { en: "DualLumi PRO", fr: "DualLumi PRO" },
     desc: {
-      en: "Windows desktop application & BLE hardware lighting controller with reverse-engineered ELK-BLEDOM and KeepSmile GATT protocols, packet coalescing, system tray companion, RGB color sync, and reactive ambient scenes.",
-      fr: "Application desktop Windows et contrôleur matériel Bluetooth Low Energy (BLE) rétro-conçu pour protocoles ELK-BLEDOM et KeepSmile, avec fusion de paquets GATT, icône en barre des tâches et scènes lumineuses réactives."
+      en: "A Windows tray app that controls ELK-BLEDOM and KeepSmile Bluetooth lights. It includes scene presets, a small floating panel, and an Electron window for the Python backend.",
+      fr: "Une application de barre système Windows pour piloter les lampes Bluetooth ELK-BLEDOM et KeepSmile. Scènes prédéfinies, petit panneau flottant et fenêtre Electron pour le backend Python."
     },
-    tech: ["Python", "Bleak (WinRT BLE)", "Electron", "GATT Reverse-Engineering", "Desktop Companion"],
+    tech: ["Python", "Bleak", "PyQt6", "Electron"],
     demo: "demos/duallumi/index.html",
     github: "https://github.com/0dh4m/duallumi-pro"
   },
@@ -89,13 +88,13 @@ const projectsData = [
     category: "desktop",
     icon: "bi-camera-video",
     gradient: "g4",
-    tag: { en: "IoT & WebRTC Streamer", fr: "IoT & Streaming WebRTC" },
-    title: { en: "TapoCam Stream & PTZ — Security Viewer", fr: "TapoCam Stream & PTZ — Visionneuse Sécurité" },
+    tag: { en: "Camera viewer", fr: "Visionneuse caméra" },
+    title: { en: "TapoCam Viewer", fr: "TapoCam Viewer" },
     desc: {
-      en: "Ultra-low latency private security camera viewer for Tapo C510W. Integrates go2rtc RTSP-to-WebRTC streaming gateway (<180ms delay), Python ONVIF WSSE digest authentication, continuous pan/tilt joystick, and one-click snapshots.",
-      fr: "Visionneuse privée de sécurité ultra-faible latence pour Tapo C510W. Passerelle go2rtc RTSP vers WebRTC (<180ms), authentification ONVIF WSSE en Python, contrôle motorisé Pan/Tilt et captures instantanées."
+      en: "A private viewer for a Tapo C510W camera. go2rtc provides the WebRTC stream, a Python server handles settings and ONVIF pan/tilt, and the page is protected by a PIN.",
+      fr: "Une visionneuse privée pour une caméra Tapo C510W. go2rtc fournit le flux WebRTC, un serveur Python gère les réglages et le pan/tilt ONVIF, et la page est protégée par un code PIN."
     },
-    tech: ["Python", "go2rtc", "WebRTC / MSE", "ONVIF PTZ", "WSSE Security", "Canvas UI"],
+    tech: ["Python", "go2rtc", "WebRTC", "ONVIF"],
     demo: "demos/tapocam/index.html",
     github: "https://github.com/0dh4m/tapocam-viewer"
   },
@@ -105,13 +104,13 @@ const projectsData = [
     category: "ai",
     icon: "bi-capsule-pill",
     gradient: "g3",
-    tag: { en: "Management System & AI", fr: "Système de Gestion & IA" },
-    title: { en: "PharmaCare PRO — Pharmacy Management & AI OCR", fr: "PharmaCare PRO — Gestion d'Officine & IA OCR" },
+    tag: { en: "Pharmacy demo", fr: "Démo pharmacie" },
+    title: { en: "PharmaCare PRO", fr: "PharmaCare PRO" },
     desc: {
-      en: "An interactive pharmacy management demo: patient records with medication history, AI-assisted prescription scanning (Gemini Vision OCR) to auto-fill patient dosages, drug-drug interaction alerts, barcode scanner simulator, and dynamic analytics dashboard in Moroccan Dirham (MAD).",
-      fr: "Démo interactive de gestion officinale : fiches patients avec historique médicamenteux, numérisation intelligente des ordonnances par IA (Gemini Vision OCR), détection des interactions médicamenteuses, lecteur code-barres et tableau de bord en Dirhams Marocains (MAD)."
+      en: "A browser demo of a pharmacy system: patient records, stock, prescription scanning with Gemini Vision, and a Chart.js dashboard. Data is stored in the browser.",
+      fr: "Une démo navigateur de gestion d'officine : dossiers patients, stock, scan d'ordonnances avec Gemini Vision et tableau de bord Chart.js. Les données restent dans le navigateur."
     },
-    tech: ["Vanilla JavaScript", "LocalStorage", "Gemini Vision OCR", "Chart.js", "Web Audio API", "Tailwind CSS"],
+    tech: ["JavaScript", "LocalStorage", "Gemini Vision", "Chart.js", "Tailwind CSS"],
     demo: "demos/pharmacare/index.html",
     github: "https://github.com/0dh4m/pharmacare-pro-ai"
   },
@@ -121,13 +120,13 @@ const projectsData = [
     category: "web",
     icon: "bi-building",
     gradient: "g4",
-    tag: { en: "Commercial Internship & Solution", fr: "Stage Professionnel & Solution" },
-    title: { en: "Guest House & Hotel Management ERP", fr: "Système de Gestion Hôtelière & Maison d'Hôtes" },
+    tag: { en: "Hotel management", fr: "Gestion hôtelière" },
+    title: { en: "Hotel Management System", fr: "Système de Gestion Hôtelière" },
     desc: {
-      en: "Engineered during commercial internship at SARL HIND ET PIERRE (Rabat). Features room allocation matrices, atomic PDO transactions with rollback safeguards, client CRM, check-in/out workflows, and automated official invoice generation in MAD.",
-      fr: "Conçu lors du stage professionnel au sein de SARL HIND ET PIERRE (Rabat). Comprend la gestion matricielle des chambres, transactions PDO atomiques avec rollback, CRM clients, gestion des arrivées/départs et facturation officielle en MAD."
+      en: "A hotel and guest-house management app built during an internship at SARL HIND ET PIERRE in Rabat. It covers rooms, guests, check-in/check-out, reservations and invoices in MAD.",
+      fr: "Une application de gestion d'hôtel et de maison d'hôtes, réalisée pendant un stage chez SARL HIND ET PIERRE à Rabat. Chambres, clients, arrivées/départs, réservations et factures en MAD."
     },
-    tech: ["PHP 8 OOP", "PDO Transactions", "MySQL 3NF", "Bootstrap 5", "Financial MAD Billing"],
+    tech: ["PHP 8", "PDO", "MySQL", "Bootstrap 5"],
     demo: "demos/hotel/index.html",
     github: "https://github.com/0dh4m/hotel-management-system"
   },
@@ -137,13 +136,13 @@ const projectsData = [
     category: "web",
     icon: "bi-broadcast-pin",
     gradient: "g5",
-    tag: { en: "Live Streaming Web App", fr: "Application Web Streaming" },
-    title: { en: "Radio Maroc Live — Moroccan Radio Platform", fr: "Radio Maroc Live — Plateforme Radio Marocaine" },
+    tag: { en: "Radio player", fr: "Lecteur radio" },
+    title: { en: "Radio Maroc Live", fr: "Radio Maroc Live" },
     desc: {
-      en: "A modern, high-performance live streaming Single Page Application for Moroccan radio stations. Features 24 live national & regional streams, instant search, category filters, LocalStorage favorites, uninterrupted continuous audio playback, and an animated audio equalizer.",
-      fr: "Plateforme de streaming audio SPA moderne diffusant 24 radios marocaines en direct sans coupure lors de la navigation, avec recherche instantanée, filtres par ville/catégorie, favoris LocalStorage et égaliseur audio animé."
+      en: "A single-page player for 24 Moroccan radio stations, with search, favourites and an audio visualizer. No backend or build step.",
+      fr: "Un lecteur monopage de 24 radios marocaines, avec recherche, favoris et visualiseur audio. Sans backend ni étape de build."
     },
-    tech: ["JavaScript (ES6+)", "HTML5 Audio API", "Bootstrap 5 RTL", "Glassmorphism", "LocalStorage"],
+    tech: ["JavaScript", "Web Audio API", "Bootstrap RTL", "LocalStorage"],
     demo: "demos/radio-maroc/index.html",
     github: "https://github.com/0dh4m/radio-maroc-live"
   },
@@ -153,13 +152,13 @@ const projectsData = [
     category: "web",
     icon: "bi-camera-reels",
     gradient: "g1",
-    tag: { en: "Multilingual Cinema Platform", fr: "Plateforme Cinéma Multilingue" },
-    title: { en: "Movies & Series Streaming Platform", fr: "Plateforme de Streaming Films & Séries" },
+    tag: { en: "Movie catalog", fr: "Catalogue de films" },
+    title: { en: "Movies & Series Platform", fr: "Plateforme Films & Séries" },
     desc: {
-      en: "Full-stack multilingual cinema and TV series streaming web platform with high-definition video player integration, 4-language localization (Arabic RTL, English, French, Italian), instant catalog search, user favorites, and visitor traffic analytics.",
-      fr: "Plateforme web complète de streaming de films et séries avec intégration de lecteur vidéo HD, internationalisation en 4 langues (Arabe RTL, Anglais, Français, Italien), recherche instantanée, favoris et suivi analytique du trafic."
+      en: "A PHP 8 and MySQL catalog for films and series, with genre filters, search, local favourites and third-party embeds. No media files are included.",
+      fr: "Un catalogue PHP 8 et MySQL de films et séries, avec filtres par genre, recherche, favoris locaux et lecteurs tiers intégrés. Aucun fichier média n'est inclus."
     },
-    tech: ["PHP 8", "JSON Data Store", "Multilingual i18n", "Responsive Cinema UI", "Traffic Analytics"],
+    tech: ["PHP 8", "MySQL", "JavaScript", "Tailwind CSS"],
     demo: "demos/movies/index.html",
     github: "https://github.com/0dh4m/movies-streaming-platform"
   }

@@ -1441,3 +1441,9 @@ h1, h2, h3, h4, h5, h6,
     -webkit-text-fill-color: currentColor;
   }
 }
+
+/* Between the lg breakpoint and wide desktop the full nav needs less padding. */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar-nav { gap: 0 !important; }
+  .nav-link { padding: 8px 8px !important; }
+}
