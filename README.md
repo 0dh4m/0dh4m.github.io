@@ -6,8 +6,8 @@
 [![Live Site](https://img.shields.io/badge/Live%20Portfolio-0dh4m.github.io-12b5a5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://0dh4m.github.io/)
 [![Stack](https://img.shields.io/badge/Stack-Vanilla%20JS%20%7C%20Bootstrap%20%7C%20Canvas-e8b44a?style=for-the-badge)](https://github.com/0dh4m/0dh4m.github.io)
 
-**The portfolio of Adham Cherkaoui Eddeqaqi (0dh4m) — software developer in Rabat, Morocco.**
-Full-stack web, C# desktop, and real-time systems, presented with a Moroccan Futurism design language: horseshoe arches, zellige geometry, Majorelle blue and saffron.
+**Portfolio of Adham Cherkaoui Eddeqaqi (0dh4m), a software developer in Rabat, Morocco.**
+Web apps, Windows desktop tools and real-time features. The site uses a Moroccan Futurism visual style: horseshoe arches, zellige geometry, Majorelle blue and saffron.
 
 [Live Site](https://0dh4m.github.io/) • [Projects](https://0dh4m.github.io/projects.html) • [Systems](#selected-systems) • [Demos](#demos) • [Author](#author--contact)
 
@@ -20,8 +20,8 @@ Full-stack web, C# desktop, and real-time systems, presented with a Moroccan Fut
 - **Moroccan Futurism design system**: ink, Majorelle blue, zellige teal, saffron and sand, with Sora, Plus Jakarta Sans and JetBrains Mono.
 - **Horseshoe-arch portrait**: a custom SVG built from zellige geometry and an AC monogram.
 - **Interactive zellige canvas**: a lightweight 2D particle field in the site palette, with reduced-motion support.
-- **Four honest system case studies**: Watch Together, DualAudio Sync, TapoCam Viewer and Hotel Management, each with its real signal path and constraints.
-- **Six curated projects on the home page** and a filterable directory of ten on `projects.html`.
+- **Four system case studies**: Watch Together, DualAudio Sync, TapoCam Viewer and Hotel Management, each with its signal path and constraints.
+- **Six projects on the home page** and a filterable directory of ten on `projects.html`.
 - **Bilingual English / French** content with a persistent language switch.
 - **No build step**: static HTML, CSS and vanilla JavaScript, deployed with GitHub Pages.
 
@@ -36,7 +36,7 @@ Full-stack web, C# desktop, and real-time systems, presented with a Moroccan Fut
 | **TapoCam Viewer** | Local-first camera viewer with ONVIF PTZ | Python, aiohttp, go2rtc, WebRTC |
 | **Hotel Management** | Transactional bookings and invoicing | PHP 8, PDO, MySQL, Bootstrap |
 
-The home page describes what each system actually does. It does not claim benchmarks or telemetry that the projects do not produce.
+The home page describes what each system does.
 
 ---
 
@@ -57,7 +57,7 @@ Every demo is a static build under `demos/` and opens in a new tab:
 | Radio Maroc Live | `demos/radio-maroc/` | Moroccan radio player |
 | Movies & Series | `demos/movies/` | Cinema catalog |
 
-Some demos are interface simulations. The README of each project states what is real and what is mocked.
+Some demos are interface simulations. Each project README says what works and what is mocked.
 
 ---
 
