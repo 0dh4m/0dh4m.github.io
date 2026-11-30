@@ -686,7 +686,7 @@
   }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1150px) {
   .landing-nav-links {
     display: none;
   }

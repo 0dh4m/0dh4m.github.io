@@ -48,6 +48,8 @@
   let activeStream = 'tapo_hd';
   let isCheckingAuth = false;
   let statusPollTimer = null;
+  let isSimulationMode = false;
+  let simLoopStarted = false;
 
   // Realtime Clock
   function updateClock() {
@@ -73,9 +75,8 @@
         lockDashboard();
       }
     } catch (e) {
-      console.warn("Auth check fallback to interactive simulation mode:", e);
-      unlockDashboard({ authenticated: true, camera_configured: true, camera_ip: '192.168.1.100 (Demo Live)' });
-      initSimulatedCameraStage();
+      isSimulationMode = true;
+      unlockDashboard({ authenticated: true, camera_configured: true, camera_ip: '192.168.1.100' });
     }
   }
 
@@ -83,6 +84,12 @@
     pinOverlay.classList.add('hidden');
     enteredPin = '';
     updatePinDots();
+
+    if (isSimulationMode) {
+      if (offlineCard) offlineCard.classList.add('hidden');
+      initSimulatedCameraStage();
+      return;
+    }
 
     if (data && !data.camera_configured) {
       offlineCard.classList.remove('hidden');
@@ -145,6 +152,10 @@
 
   async function submitPin(pin) {
     if (isCheckingAuth) return;
+    if (isSimulationMode) {
+      unlockDashboard({ authenticated: true, camera_configured: true, camera_ip: '192.168.1.100' });
+      return;
+    }
     isCheckingAuth = true;
     pinError.textContent = 'Verifying security token...';
 
@@ -305,6 +316,10 @@
 
   // Lock Button
   lockBtn.addEventListener('click', async () => {
+    if (isSimulationMode) {
+      lockDashboard();
+      return;
+    }
     try {
       await fetch('/api/auth/logout', { method: 'POST' });
     } catch (e) {}
@@ -349,6 +364,11 @@
   async function openSettings() {
     settingsModal.classList.remove('hidden');
     settingsMsg.textContent = '';
+    if (isSimulationMode) {
+      settingsMsg.style.color = 'var(--accent-amber)';
+      settingsMsg.textContent = 'Preview mode: settings are disabled. Run the local server to configure the camera.';
+      return;
+    }
     
     try {
       const res = await fetch('/api/config');
@@ -370,6 +390,10 @@
 
   // Test Camera Ping
   async function testCameraConnection() {
+    if (isSimulationMode) {
+      alert('Preview mode: the camera is not connected. Run the local server to test the camera.');
+      return;
+    }
     testPingBtn.innerHTML = 'Pinging Camera...';
     modalTestBtn.innerHTML = 'Testing...';
 
@@ -397,6 +421,11 @@
   settingsForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     settingsMsg.style.color = 'var(--accent-cyan)';
+    if (isSimulationMode) {
+      settingsMsg.style.color = 'var(--accent-amber)';
+      settingsMsg.textContent = 'Preview mode: settings are disabled. Run the local server to configure the camera.';
+      return;
+    }
     settingsMsg.textContent = 'Saving configuration & restarting streaming engine...';
 
     const ip = document.getElementById('cfgIp').value.trim();
@@ -459,6 +488,13 @@
 
   async function sendPtzMove(direction) {
     if (isPtzMoving) return;
+    if (isSimulationMode) {
+      if (direction === 'up') simTilt = Math.max(-60, simTilt - 10);
+      else if (direction === 'down') simTilt = Math.min(60, simTilt + 10);
+      else if (direction === 'left') simPan = Math.max(-180, simPan - 15);
+      else if (direction === 'right') simPan = Math.min(180, simPan + 15);
+      return;
+    }
     if (isConfidentialActive) {
       if (ptzStatus) {
         ptzStatus.textContent = 'LOCKED (PRIVACY)';
@@ -551,6 +587,8 @@
       if (confidentialBtnText) confidentialBtnText.textContent = '🔒 وضع السرية مفعل';
       confidentialCard?.classList.remove('hidden');
       stopVideoStream();
+      const simCanvas = document.getElementById('simCamCanvas');
+      if (simCanvas) simCanvas.style.display = 'none';
       liveStatusText.textContent = '🔒 CONFIDENTIAL • LENS TUCKED & STREAM OFF';
       liveDot.style.background = '#a855f7';
       if (ptzStatus) {
@@ -565,12 +603,19 @@
         ptzStatus.textContent = 'READY';
         ptzStatus.style.color = 'var(--accent-cyan)';
       }
-      startVideoStream();
-      liveStatusText.textContent = 'CONNECTING...';
-      liveDot.style.background = 'var(--accent-amber)';
+      if (isSimulationMode) {
+        const simCanvas = document.getElementById('simCamCanvas');
+        if (simCanvas) simCanvas.style.display = 'block';
+        liveStatusText.textContent = 'ONLINE • WEBRTC STREAM';
+        liveDot.style.background = '#10b981';
+      } else {
+        startVideoStream();
+        liveStatusText.textContent = 'CONNECTING...';
+        liveDot.style.background = 'var(--accent-amber)';
+      }
     }
 
-    if (syncServer) {
+    if (syncServer && !isSimulationMode) {
       try {
         await fetch('/api/privacy/toggle', {
           method: 'POST',
@@ -586,9 +631,6 @@
   confidentialBtn?.addEventListener('click', () => setConfidentialMode(!isConfidentialActive));
   disableConfidentialBtn?.addEventListener('click', () => setConfidentialMode(false));
 
-  // Start initialization
-  checkAuthStatus();
-
   // ==========================================
   // INTERACTIVE SIMULATION ENGINE FOR PORTFOLIO DEMO
   // ==========================================
@@ -598,6 +640,8 @@
   let isNightVision = false;
 
   function initSimulatedCameraStage() {
+    if (simLoopStarted) return;
+    simLoopStarted = true;
     if (offlineCard) offlineCard.classList.add('hidden');
     liveStatusText.textContent = 'ONLINE • WEBRTC STREAM';
     liveDot.style.background = '#10b981';
@@ -624,8 +668,43 @@
 
     function renderFrame() {
       frame++;
-      ctx.fillStyle = isNightVision ? '#04170e' : '#070b14';
+      const bg = ctx.createLinearGradient(0, 0, 0, canvas.height);
+      bg.addColorStop(0, isNightVision ? '#04231a' : '#0b1624');
+      bg.addColorStop(0.62, isNightVision ? '#031a13' : '#0a111c');
+      bg.addColorStop(1, isNightVision ? '#02120d' : '#070c14');
+      ctx.fillStyle = bg;
       ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // Simple room so the preview reads as a camera feed, not a blank panel.
+      ctx.fillStyle = isNightVision ? 'rgba(16, 185, 129, 0.10)' : 'rgba(56, 120, 180, 0.12)';
+      ctx.fillRect(0, canvas.height * 0.68, canvas.width, canvas.height * 0.32);
+
+      const winX = canvas.width * 0.66, winY = canvas.height * 0.16;
+      const winW = canvas.width * 0.22, winH = canvas.height * 0.30;
+      ctx.fillStyle = isNightVision ? 'rgba(52, 211, 153, 0.16)' : 'rgba(96, 165, 250, 0.18)';
+      ctx.fillRect(winX, winY, winW, winH);
+      ctx.strokeStyle = isNightVision ? 'rgba(52, 211, 153, 0.5)' : 'rgba(96, 165, 250, 0.45)';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(winX, winY, winW, winH);
+      ctx.beginPath();
+      ctx.moveTo(winX + winW / 2, winY); ctx.lineTo(winX + winW / 2, winY + winH);
+      ctx.moveTo(winX, winY + winH / 2); ctx.lineTo(winX + winW, winY + winH / 2);
+      ctx.stroke();
+
+      const doorX = canvas.width * 0.12, doorY = canvas.height * 0.28;
+      const doorW = canvas.width * 0.13, doorH = canvas.height * 0.40;
+      ctx.fillStyle = isNightVision ? 'rgba(4, 30, 20, 0.9)' : 'rgba(8, 18, 32, 0.9)';
+      ctx.fillRect(doorX, doorY, doorW, doorH);
+      ctx.strokeStyle = isNightVision ? 'rgba(52, 211, 153, 0.35)' : 'rgba(148, 163, 184, 0.35)';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(doorX, doorY, doorW, doorH);
+
+      const sofaX = canvas.width * 0.36, sofaY = canvas.height * 0.56;
+      const sofaW = canvas.width * 0.26, sofaH = canvas.height * 0.14;
+      ctx.fillStyle = isNightVision ? 'rgba(16, 185, 129, 0.18)' : 'rgba(71, 110, 160, 0.22)';
+      ctx.fillRect(sofaX, sofaY, sofaW, sofaH);
+      ctx.strokeStyle = isNightVision ? 'rgba(52, 211, 153, 0.35)' : 'rgba(148, 163, 184, 0.3)';
+      ctx.strokeRect(sofaX, sofaY, sofaW, sofaH);
 
       // Draw perspective room grid
       ctx.strokeStyle = isNightVision ? 'rgba(16, 185, 129, 0.15)' : 'rgba(14, 165, 233, 0.12)';
@@ -709,6 +788,20 @@
         else { simPan = 0; simTilt = 0; }
       };
     });
+  }
+
+  // Start initialization. On a public host there is no local server, so use
+  // the simulation directly instead of firing requests that cannot succeed.
+  const isPublicPreview =
+    new URLSearchParams(location.search).has('preview') ||
+    location.protocol === 'file:' ||
+    /(^|\.)github\.io$/.test(location.hostname);
+
+  if (isPublicPreview) {
+    isSimulationMode = true;
+    unlockDashboard({ authenticated: true, camera_configured: true, camera_ip: '192.168.1.100' });
+  } else {
+    checkAuthStatus();
   }
 
 })();

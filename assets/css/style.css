@@ -40,13 +40,13 @@
   --grad-border: linear-gradient(135deg, rgba(232, 180, 74, 0.55) 0%, rgba(243, 231, 207, 0.08) 45%, rgba(18, 181, 165, 0.35) 100%);
   --grad-gold: linear-gradient(135deg, #f6d98a 0%, #e8b44a 45%, #b8862f 100%);
 
-  /* Project Thumb Gradients — deep jewel tones */
+  /* Project Thumb Gradients — one blue/teal family */
   --g1: linear-gradient(135deg, #0a1024 0%, #1e3fcc 100%);
-  --g2: linear-gradient(135deg, #061a1a 0%, #0f766e 100%);
-  --g3: linear-gradient(135deg, #120a24 0%, #5b2a86 100%);
-  --g4: linear-gradient(135deg, #1a1206 0%, #a16207 100%);
-  --g5: linear-gradient(135deg, #06121f 0%, #0e7490 100%);
-  --g6: linear-gradient(135deg, #1a0a12 0%, #9d174d 100%);
+  --g2: linear-gradient(135deg, #081428 0%, #24479e 100%);
+  --g3: linear-gradient(135deg, #0a1024 0%, #1b5f9e 100%);
+  --g4: linear-gradient(135deg, #061a1a 0%, #14706f 100%);
+  --g5: linear-gradient(135deg, #0a1024 0%, #2a52a8 100%);
+  --g6: linear-gradient(135deg, #0b1220 0%, #2f5bff 100%);
 }
 
 /* ==========================================================================

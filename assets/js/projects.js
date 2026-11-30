@@ -83,7 +83,7 @@
             </div>
             <div class="d-flex gap-2">
               <a href="${demoLink}" class="project-demo-btn flex-grow-1"${demoExt ? ' target="_blank" rel="noopener"' : ''}>
-                <span>${t('projects.demo') || 'Live Demo'}</span>
+                <span>${t('projects.demo') || 'Preview'}</span>
                 <i class="bi bi-box-arrow-up-right"></i>
               </a>
               ${p.github ? `
