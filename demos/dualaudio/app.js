@@ -290,6 +290,11 @@ function startStatusChecker() {
 }
 
 async function fetchStatus() {
+    if (new URLSearchParams(location.search).has('preview') ||
+        !['localhost', '127.0.0.1', '::1'].includes(location.hostname)) {
+        isSimulated = true;
+        return;
+    }
     try {
         const res = await fetch('/api/status', { signal: AbortSignal.timeout(1500) });
         if (!res.ok) throw new Error('API offline');

@@ -72,8 +72,8 @@ const translations = {
     projects: {
       kicker: "Projects",
       title: "Other projects",
-      subtitle: "Ten projects, with demos and source code.",
-      demo: "Live demo",
+      subtitle: "Ten projects, with previews and source code.",
+      demo: "Preview",
       view_all: "All projects",
       c1: {
         tag: "Cybersecurity platform",
@@ -226,8 +226,8 @@ const translations = {
     projects: {
       kicker: "Projets",
       title: "Autres projets",
-      subtitle: "Dix projets, avec démos et code source.",
-      demo: "Démo",
+      subtitle: "Dix projets, avec aperçus et code source.",
+      demo: "Aperçu",
       view_all: "Tous les projets",
       c1: {
         tag: "Plateforme cybersécurité",

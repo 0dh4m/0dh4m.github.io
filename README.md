@@ -9,7 +9,7 @@
 **Portfolio of Adham Cherkaoui Eddeqaqi (0dh4m), a software developer in Rabat, Morocco.**
 Web apps, Windows desktop tools and real-time features. The site uses a Moroccan Futurism visual style: horseshoe arches, zellige geometry, Majorelle blue and saffron.
 
-[Live Site](https://0dh4m.github.io/) • [Projects](https://0dh4m.github.io/projects.html) • [Systems](#selected-systems) • [Demos](#demos) • [Author](#author--contact)
+[Live Site](https://0dh4m.github.io/) • [Projects](https://0dh4m.github.io/projects.html) • [Systems](#selected-systems) • [Previews](#previews) • [Author](#author--contact)
 
 </div>
 
@@ -40,11 +40,11 @@ The home page describes what each system does.
 
 ---
 
-## Demos
+## Previews
 
-Every demo is a static build under `demos/` and opens in a new tab:
+Every preview is a static build under `demos/` and opens in a new tab:
 
-| Demo | Path | Project |
+| Preview | Path | Project |
 | :--- | :--- | :--- |
 | Watch Together | `demos/watch-together/` | Synchronized media room |
 | CyberOps Academy | `demos/cyberops/` | Cybersecurity study platform |
@@ -57,7 +57,7 @@ Every demo is a static build under `demos/` and opens in a new tab:
 | Radio Maroc Live | `demos/radio-maroc/` | Moroccan radio player |
 | Movies & Series | `demos/movies/` | Cinema catalog |
 
-Some demos are interface simulations. Each project README says what works and what is mocked.
+Some previews are interface simulations. Each project README says what works and what is mocked.
 
 ---
 
@@ -76,7 +76,7 @@ Some demos are interface simulations. Each project README says what works and wh
 │   ├── js/                     # Theme, i18n, typewriter, canvas, project data
 │   ├── cv/                     # English and French PDF CVs
 │   └── img/                    # Arch portrait, zellige and khatam motifs
-└── demos/                      # Static project demos
+└── demos/                      # Static project previews
 ```
 
 ---
