@@ -64,15 +64,15 @@ const translations = {
       cat4: "Tools & Automation"
     },
     projects_filter: {
-      all: "All Projects (10)",
-      web: "Web & Real-Time (4)",
-      desktop: "Desktop & Hardware (4)",
-      ai: "Cybersecurity & AI (2)"
+      all: "All Projects (6)",
+      web: "Web & Real-Time (2)",
+      desktop: "Desktop & Hardware (3)",
+      ai: "Cybersecurity & AI (1)"
     },
     projects: {
       kicker: "Projects",
       title: "Other projects",
-      subtitle: "Ten projects, with previews and source code.",
+      subtitle: "Six projects, with previews and source code.",
       demo: "Preview",
       view_all: "All projects",
       c1: {
@@ -88,22 +88,22 @@ const translations = {
         desc: "A Windows tray app that controls ELK-BLEDOM and KeepSmile Bluetooth lights, with scene presets, a small floating panel, and an Electron window for the Python backend."
       },
       c4: {
-        tag: "PHP catalog",
-        desc: "A PHP 8 and MySQL catalog for films and series, with genre filters, search, local favourites and third-party embeds. No media files are included."
+        tag: "Real-time web app",
+        desc: "A shared viewing room where people watch the same video, chat, and talk over WebRTC. Socket.IO keeps playback in sync and corrects clients that drift."
       },
       c5: {
-        tag: "Live radio",
-        desc: "A single-page player for 24 Moroccan radio stations, with search, favourites and an audio visualizer. No backend or build step."
+        tag: "Windows audio",
+        desc: "Sends one Windows audio stream to a Sonos speaker and a Bluetooth or AUX speaker at the same time. A delay setting lines up the two outputs."
       },
       c6: {
-        tag: "Pharmacy demo",
-        desc: "A browser demo of a pharmacy system: patient records, stock, prescription scanning with Gemini Vision, and a Chart.js dashboard. Data stays in the browser."
+        tag: "Hotel management",
+        desc: "A hotel and guest-house management app built during an internship at SARL HIND ET PIERRE in Rabat. It covers rooms, guests, check-in/check-out, reservations and invoices in MAD."
       }
     },
     projects_page: {
       kicker: "Projects",
       title: "All projects",
-      subtitle: "Ten projects, filtered by type.",
+      subtitle: "Six projects, filtered by type.",
       back_home: "Back to Home",
       more: "More projects are on GitHub.",
       github_cta: "GitHub"
@@ -124,9 +124,9 @@ const translations = {
         desc: "Sends the same Windows audio to a Sonos speaker and a Bluetooth or AUX speaker at once. A delay setting lines them up by ear."
       },
       s3: {
-        domain: "Local-first video",
-        title: "TapoCam Viewer",
-        desc: "A private viewer for a Tapo C510W camera. go2rtc provides the WebRTC stream, a small Python server handles settings and PTZ, and the page is locked with a PIN."
+        domain: "BLE hardware",
+        title: "DualLumi PRO",
+        desc: "A Windows tray app that controls ELK-BLEDOM and KeepSmile Bluetooth lights, with scene presets, a small floating panel, and an Electron window over a Python backend."
       },
       s4: {
         domain: "Transactional CRUD",
@@ -218,15 +218,15 @@ const translations = {
       cat4: "Outils & Automatisation"
     },
     projects_filter: {
-      all: "Tous les projets (10)",
-      web: "Web & Temps Réel (4)",
-      desktop: "Desktop & Matériel (4)",
-      ai: "Cybersécurité & IA (2)"
+      all: "Tous les projets (6)",
+      web: "Web & Temps Réel (2)",
+      desktop: "Desktop & Matériel (3)",
+      ai: "Cybersécurité & IA (1)"
     },
     projects: {
       kicker: "Projets",
       title: "Autres projets",
-      subtitle: "Dix projets, avec aperçus et code source.",
+      subtitle: "Six projets, avec aperçus et code source.",
       demo: "Aperçu",
       view_all: "Tous les projets",
       c1: {
@@ -242,22 +242,22 @@ const translations = {
         desc: "Une application de barre système Windows pour piloter les lampes Bluetooth ELK-BLEDOM et KeepSmile. Scènes prédéfinies, petit panneau flottant et fenêtre Electron pour le backend Python."
       },
       c4: {
-        tag: "Catalogue PHP",
-        desc: "Un catalogue PHP 8 et MySQL de films et séries, avec filtres par genre, recherche, favoris locaux et lecteurs tiers intégrés. Aucun fichier média n'est inclus."
+        tag: "Application web temps réel",
+        desc: "Une salle de visionnage partagée : même vidéo, chat et voix WebRTC. Socket.IO synchronise la lecture et corrige les clients qui dérivent."
       },
       c5: {
-        tag: "Radio en direct",
-        desc: "Un lecteur monopage de 24 radios marocaines, avec recherche, favoris et visualiseur audio. Sans backend ni étape de build."
+        tag: "Audio Windows",
+        desc: "Envoie un même flux audio Windows vers une enceinte Sonos et une enceinte Bluetooth ou AUX en même temps. Un réglage de retard aligne les deux sorties."
       },
       c6: {
-        tag: "Démo pharmacie",
-        desc: "Une démo navigateur de gestion d'officine : dossiers patients, stock, scan d'ordonnances avec Gemini Vision et tableau de bord Chart.js. Les données restent dans le navigateur."
+        tag: "Gestion hôtelière",
+        desc: "Une application de gestion d'hôtel et de maison d'hôtes, réalisée pendant un stage chez SARL HIND ET PIERRE à Rabat. Chambres, clients, arrivées/départs, réservations et factures en MAD."
       }
     },
     projects_page: {
       kicker: "Projets",
       title: "Tous les projets",
-      subtitle: "Dix projets, filtrés par type.",
+      subtitle: "Six projets, filtrés par type.",
       back_home: "Retour à l'accueil",
       more: "D'autres projets sont sur GitHub.",
       github_cta: "GitHub"
@@ -278,9 +278,9 @@ const translations = {
         desc: "Envoie un même flux audio Windows vers une enceinte Sonos et une enceinte Bluetooth ou AUX en même temps. Un réglage de retard aligne les deux sorties."
       },
       s3: {
-        domain: "Vidéo locale",
-        title: "TapoCam Viewer",
-        desc: "Une visionneuse privée pour une caméra Tapo C510W. go2rtc fournit le flux WebRTC, un serveur Python gère les réglages et le pan/tilt ONVIF, et la page est protégée par un code PIN."
+        domain: "Matériel BLE",
+        title: "DualLumi PRO",
+        desc: "Une application de barre système Windows pour piloter les lampes Bluetooth ELK-BLEDOM et KeepSmile. Scènes prédéfinies, petit panneau flottant et fenêtre Electron pour le backend Python."
       },
       s4: {
         domain: "CRUD transactionnel",

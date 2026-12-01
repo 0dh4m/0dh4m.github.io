@@ -20,8 +20,8 @@ Web apps, Windows desktop tools and real-time features. The site uses a Moroccan
 - **Moroccan Futurism design system**: ink, Majorelle blue, zellige teal, saffron and sand, with Sora, Plus Jakarta Sans and JetBrains Mono.
 - **Horseshoe-arch portrait**: a custom SVG built from zellige geometry and an AC monogram.
 - **Interactive zellige canvas**: a lightweight 2D particle field in the site palette, with reduced-motion support.
-- **Four system case studies**: Watch Together, DualAudio Sync, TapoCam Viewer and Hotel Management, each with its signal path and constraints.
-- **Six projects on the home page** and a filterable directory of ten on `projects.html`.
+- **Four system case studies**: Watch Together, DualAudio Sync, DualLumi PRO and Hotel Management, each with its signal path and constraints.
+- **Six projects on the home page** and the same six in the filterable directory on `projects.html`.
 - **Bilingual English / French** content with a persistent language switch.
 - **No build step**: static HTML, CSS and vanilla JavaScript, deployed with GitHub Pages.
 
@@ -33,7 +33,7 @@ Web apps, Windows desktop tools and real-time features. The site uses a Moroccan
 | :--- | :--- | :--- |
 | **Watch Together** | Synchronized viewing, chat and WebRTC voice | Node.js, Socket.IO, WebRTC, SQLite |
 | **DualAudio Sync** | One Windows stream to Sonos + Bluetooth/AUX | Python, Flask, WASAPI, SoCo |
-| **TapoCam Viewer** | Local-first camera viewer with ONVIF PTZ | Python, aiohttp, go2rtc, WebRTC |
+| **DualLumi PRO** | BLE lighting control for ELK-BLEDOM and KeepSmile | Python, Bleak, PyQt6, Electron |
 | **Hotel Management** | Transactional bookings and invoicing | PHP 8, PDO, MySQL, Bootstrap |
 
 The home page describes what each system does.
@@ -51,11 +51,7 @@ Every preview is a static build under `demos/` and opens in a new tab:
 | Happy Gym PRO | `demos/hmp/home.html` | Nutrition and meal planning |
 | DualAudio Sync | `demos/dualaudio/` | Windows audio routing controller |
 | DualLumi PRO | `demos/duallumi/` | BLE lighting dashboard |
-| TapoCam Viewer | `demos/tapocam/` | Camera viewer UI |
-| PharmaCare PRO | `demos/pharmacare/` | Pharmacy management demo |
 | Hotel Management | `demos/hotel/` | Reservation and invoicing demo |
-| Radio Maroc Live | `demos/radio-maroc/` | Moroccan radio player |
-| Movies & Series | `demos/movies/` | Cinema catalog |
 
 Some previews are interface simulations. Each project README says what works and what is mocked.
 
@@ -66,7 +62,7 @@ Some previews are interface simulations. Each project README says what works and
 ```text
 0dh4m.github.io/
 ├── index.html                  # Home: hero, about, skills, systems, six projects, contact
-├── projects.html               # Filterable directory of ten projects
+├── projects.html               # Filterable directory of six projects
 ├── cv_en.html                  # English web CV
 ├── cv_fr.html                  # French web CV
 ├── assets/
