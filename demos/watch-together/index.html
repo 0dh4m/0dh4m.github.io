@@ -131,8 +131,8 @@
           
           <!-- Cinema Screen Box -->
           <div id="video-container" class="relative rounded-2xl overflow-hidden bg-black aspect-video border border-white/10 shadow-2xl flex items-center justify-center group">
-            <video id="cinema-video" class="w-full h-full object-contain" playsinline preload="metadata">
-              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4" type="video/mp4">
+            <video id="cinema-video" class="w-full h-full object-contain" playsinline preload="metadata" poster="https://archive.org/services/img/Tears-of-Steel">
+              <source src="https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4" type="video/mp4">
             </video>
 
             <!-- Reaction Bubbles Container -->
@@ -161,9 +161,9 @@
                 <!-- Video Select & Fullscreen -->
                 <div class="flex items-center gap-2">
                   <select id="video-select" onchange="switchVideoSource()" class="px-2 py-1 rounded-lg bg-zinc-900 border border-white/10 text-[11px] text-zinc-300 focus:outline-none focus:border-blue-500">
-                    <option value="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4">Tears of Steel (Sci-Fi)</option>
-                    <option value="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4">Sintel (Animation)</option>
-                    <option value="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4">Big Buck Bunny</option>
+                    <option value="https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4" data-poster="https://archive.org/services/img/Tears-of-Steel">Tears of Steel (Sci-Fi)</option>
+                    <option value="https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4" data-poster="https://media.w3.org/2010/05/sintel/poster.png">Sintel (Animation)</option>
+                    <option value="https://media.w3.org/2010/05/bunny/trailer.mp4" data-poster="https://media.w3.org/2010/05/bunny/poster.png">Big Buck Bunny</option>
                   </select>
                 </div>
               </div>
@@ -399,7 +399,10 @@
     }
 
     function switchVideoSource() {
-      const src = document.getElementById('video-select').value;
+      const select = document.getElementById('video-select');
+      const src = select.value;
+      const poster = select.options[select.selectedIndex].dataset.poster;
+      if (poster) video.poster = poster;
       video.src = src;
       video.play();
       playIcon.className = "fa-solid fa-pause text-xs";

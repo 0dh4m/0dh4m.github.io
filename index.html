@@ -23,9 +23,9 @@
   <link id="bootstrap-css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
 
   <!-- Custom Portfolio Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=2026113001">
+  <link rel="stylesheet" href="assets/css/style.css?v=2026120101">
   <!-- Home redesign layer -->
-  <link rel="stylesheet" href="assets/css/home.css?v=2026113001">
+  <link rel="stylesheet" href="assets/css/home.css?v=2026120101">
   <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
@@ -197,7 +197,7 @@
             <div class="row g-3 mb-4">
               <div class="col-4">
                 <div class="stat-box reveal">
-                  <div class="stat-num">10</div>
+                  <div class="stat-num">6</div>
                   <div class="stat-label" data-i18n="about.stats.t1">Projects</div>
                 </div>
               </div>
@@ -380,24 +380,24 @@
           <article class="system-card reveal">
             <div class="system-top">
               <span class="system-index" aria-hidden="true">03</span>
-              <span class="system-domain" data-i18n="systems.s3.domain">Local-first video</span>
+              <span class="system-domain" data-i18n="systems.s3.domain">BLE hardware</span>
             </div>
-            <h3 data-i18n="systems.s3.title">TapoCam Viewer</h3>
-            <p data-i18n="systems.s3.desc">A private viewer for a Tapo C510W camera. go2rtc provides the WebRTC stream, a small Python server handles settings and PTZ, and the page is locked with a PIN.</p>
+            <h3 data-i18n="systems.s3.title">DualLumi PRO</h3>
+            <p data-i18n="systems.s3.desc">A Windows tray app that controls ELK-BLEDOM and KeepSmile Bluetooth lights, with scene presets, a small floating panel, and an Electron window over a Python backend.</p>
             <div class="system-path" aria-label="Signal path">
-              <span>Camera</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
-              <span>go2rtc</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
-              <span>WebRTC</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
-              <span>Browser</span>
+              <span>Windows</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              <span>BLE GATT</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              <span>ELK-BLEDOM</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              <span>Lights</span>
             </div>
             <div class="system-footer">
               <div class="d-flex flex-wrap gap-2">
                 <span class="tech-badge">Python</span>
-                <span class="tech-badge">aiohttp</span>
-                <span class="tech-badge">go2rtc</span>
-                <span class="tech-badge">ONVIF</span>
+                <span class="tech-badge">Bleak</span>
+                <span class="tech-badge">PyQt6</span>
+                <span class="tech-badge">Electron</span>
               </div>
-              <a href="https://github.com/0dh4m/tapocam-viewer" target="_blank" rel="noopener" class="system-link">
+              <a href="https://github.com/0dh4m/duallumi-pro" target="_blank" rel="noopener" class="system-link">
                 <span data-i18n="systems.repo">Repo</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
               </a>
             </div>
@@ -540,30 +540,30 @@
             </article>
           </div>
 
-          <!-- Movies & Series -->
+          <!-- Watch Together -->
           <div class="col-md-6 col-lg-4">
             <article class="project-card card-custom h-100 reveal">
-              <div class="project-thumb g5">
+              <div class="project-thumb g1">
                 <i class="bi bi-film" aria-hidden="true"></i>
-                <span class="project-tag" data-i18n="projects.c4.tag">PHP catalog</span>
+                <span class="project-tag" data-i18n="projects.c4.tag">Real-time web app</span>
               </div>
               <div class="p-4 d-flex flex-column flex-grow-1">
-                <h3 class="h5 fw-bold">Movies &amp; Series Platform</h3>
+                <h3 class="h5 fw-bold">Watch Together</h3>
                 <p class="text-muted-custom flex-grow-1" data-i18n="projects.c4.desc">
-                  A PHP 8 and MySQL catalog for films and series, with genre filters, search, local favourites and third-party embeds. No media files are included.
+                  A shared viewing room where people watch the same video, chat, and talk over WebRTC. Socket.IO keeps playback in sync and corrects clients that drift.
                 </p>
                 <div class="d-flex flex-wrap gap-2 mb-3">
-                  <span class="tech-badge">PHP 8</span>
-                  <span class="tech-badge">MySQL</span>
-                  <span class="tech-badge">Tailwind</span>
-                  <span class="tech-badge">JavaScript</span>
+                  <span class="tech-badge">Node.js</span>
+                  <span class="tech-badge">Socket.IO</span>
+                  <span class="tech-badge">WebRTC</span>
+                  <span class="tech-badge">SQLite</span>
                 </div>
                 <div class="d-flex gap-2">
-                  <a href="demos/movies/index.html" class="project-demo-btn flex-grow-1" target="_blank" rel="noopener">
+                  <a href="demos/watch-together/index.html" class="project-demo-btn flex-grow-1" target="_blank" rel="noopener">
                     <span data-i18n="projects.demo">Preview</span>
                     <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
                   </a>
-                  <a href="https://github.com/0dh4m/movies-streaming-platform" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary d-flex align-items-center justify-content-center px-3 rounded-pill" title="GitHub Repository" aria-label="Movies and Series Platform on GitHub">
+                  <a href="https://github.com/0dh4m/watch-together" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary d-flex align-items-center justify-content-center px-3 rounded-pill" title="GitHub Repository" aria-label="Watch Together on GitHub">
                     <i class="bi bi-github fs-6" aria-hidden="true"></i>
                   </a>
                 </div>
@@ -571,29 +571,30 @@
             </article>
           </div>
 
-          <!-- Radio Maroc -->
+          <!-- DualAudio Sync -->
           <div class="col-md-6 col-lg-4">
             <article class="project-card card-custom h-100 reveal">
               <div class="project-thumb g3">
-                <i class="bi bi-broadcast" aria-hidden="true"></i>
-                <span class="project-tag" data-i18n="projects.c5.tag">Live radio</span>
+                <i class="bi bi-soundwave" aria-hidden="true"></i>
+                <span class="project-tag" data-i18n="projects.c5.tag">Windows audio</span>
               </div>
               <div class="p-4 d-flex flex-column flex-grow-1">
-                <h3 class="h5 fw-bold">Radio Maroc Live</h3>
+                <h3 class="h5 fw-bold">DualAudio Sync</h3>
                 <p class="text-muted-custom flex-grow-1" data-i18n="projects.c5.desc">
-                  A single-page player for 24 Moroccan radio stations, with search, favourites and an audio visualizer. No backend or build step.
+                  Sends one Windows audio stream to a Sonos speaker and a Bluetooth or AUX speaker at the same time. A delay setting lines up the two outputs.
                 </p>
                 <div class="d-flex flex-wrap gap-2 mb-3">
-                  <span class="tech-badge">JavaScript</span>
+                  <span class="tech-badge">Python</span>
+                  <span class="tech-badge">WASAPI</span>
+                  <span class="tech-badge">UPnP</span>
                   <span class="tech-badge">Web Audio</span>
-                  <span class="tech-badge">Bootstrap RTL</span>
                 </div>
                 <div class="d-flex gap-2">
-                  <a href="demos/radio-maroc/index.html" class="project-demo-btn flex-grow-1" target="_blank" rel="noopener">
+                  <a href="demos/dualaudio/index.html" class="project-demo-btn flex-grow-1" target="_blank" rel="noopener">
                     <span data-i18n="projects.demo">Preview</span>
                     <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
                   </a>
-                  <a href="https://github.com/0dh4m/radio-maroc-live" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary d-flex align-items-center justify-content-center px-3 rounded-pill" title="GitHub Repository" aria-label="Radio Maroc Live on GitHub">
+                  <a href="https://github.com/0dh4m/dualaudio-sync" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary d-flex align-items-center justify-content-center px-3 rounded-pill" title="GitHub Repository" aria-label="DualAudio Sync on GitHub">
                     <i class="bi bi-github fs-6" aria-hidden="true"></i>
                   </a>
                 </div>
@@ -601,30 +602,30 @@
             </article>
           </div>
 
-          <!-- PharmaCare -->
+          <!-- Hotel Management -->
           <div class="col-md-6 col-lg-4">
             <article class="project-card card-custom h-100 reveal">
-              <div class="project-thumb g6">
-                <i class="bi bi-capsule" aria-hidden="true"></i>
-                <span class="project-tag" data-i18n="projects.c6.tag">Pharmacy demo</span>
+              <div class="project-thumb g5">
+                <i class="bi bi-building" aria-hidden="true"></i>
+                <span class="project-tag" data-i18n="projects.c6.tag">Hotel management</span>
               </div>
               <div class="p-4 d-flex flex-column flex-grow-1">
-                <h3 class="h5 fw-bold">PharmaCare PRO</h3>
+                <h3 class="h5 fw-bold">Hotel Management System</h3>
                 <p class="text-muted-custom flex-grow-1" data-i18n="projects.c6.desc">
-                  A browser demo of a pharmacy system: patient records, stock, prescription scanning with Gemini Vision, and a Chart.js dashboard. Data stays in the browser.
+                  A hotel and guest-house management app built during an internship at SARL HIND ET PIERRE in Rabat. It covers rooms, guests, check-in/check-out, reservations and invoices in MAD.
                 </p>
                 <div class="d-flex flex-wrap gap-2 mb-3">
-                  <span class="tech-badge">JavaScript</span>
-                  <span class="tech-badge">Tailwind</span>
-                  <span class="tech-badge">Chart.js</span>
-                  <span class="tech-badge">Gemini</span>
+                  <span class="tech-badge">PHP 8</span>
+                  <span class="tech-badge">PDO</span>
+                  <span class="tech-badge">MySQL</span>
+                  <span class="tech-badge">Bootstrap 5</span>
                 </div>
                 <div class="d-flex gap-2">
-                  <a href="demos/pharmacare/index.html" class="project-demo-btn flex-grow-1" target="_blank" rel="noopener">
+                  <a href="demos/hotel/index.html" class="project-demo-btn flex-grow-1" target="_blank" rel="noopener">
                     <span data-i18n="projects.demo">Preview</span>
                     <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
                   </a>
-                  <a href="https://github.com/0dh4m/pharmacare-pro-ai" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary d-flex align-items-center justify-content-center px-3 rounded-pill" title="GitHub Repository" aria-label="PharmaCare PRO on GitHub">
+                  <a href="https://github.com/0dh4m/hotel-management-system" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary d-flex align-items-center justify-content-center px-3 rounded-pill" title="GitHub Repository" aria-label="Hotel Management System on GitHub">
                     <i class="bi bi-github fs-6" aria-hidden="true"></i>
                   </a>
                 </div>
@@ -796,9 +797,9 @@
 
   <!-- ==================== SCRIPTS ==================== -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/translations.js?v=2026113001"></script>
-  <script src="assets/js/main.js?v=2026113001"></script>
-  <script src="assets/js/scroll-effects.js?v=2026113001"></script>
-  <script src="assets/js/page-transition.js?v=2026113001"></script>
+  <script src="assets/js/translations.js?v=2026120101"></script>
+  <script src="assets/js/main.js?v=2026120101"></script>
+  <script src="assets/js/scroll-effects.js?v=2026120101"></script>
+  <script src="assets/js/page-transition.js?v=2026120101"></script>
 </body>
 </html>

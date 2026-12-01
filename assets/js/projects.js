@@ -58,13 +58,7 @@
     grid.innerHTML = '';
     const filtered = projectsData.filter(p => activeFilter === 'all' || p.category === activeFilter);
     filtered.forEach((p, idx) => {
-      let demoLink = p.demo;
-      if (p.id === 'movies') {
-        demoLink = 'demos/movies/index.html';
-      }
-      if (p.id === 'pharmacare' && (!p.github || p.github.includes('portfolio'))) {
-        p.github = 'https://github.com/0dh4m/pharmacare-pro-ai';
-      }
+      const demoLink = p.demo;
       const demoExt = demoLink && demoLink !== '#';
       const col = document.createElement('div');
       col.className = 'col-md-6 col-lg-4 reveal' + (firstRender ? '' : ' visible');
