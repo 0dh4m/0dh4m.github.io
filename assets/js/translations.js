@@ -105,7 +105,8 @@ const translations = {
       title: "All projects",
       subtitle: "Six projects, filtered by type.",
       back_home: "Back to Home",
-      more: "More projects are on GitHub.",
+      more_title: "Source code on GitHub",
+      more: "Source code is on GitHub.",
       github_cta: "GitHub"
     },
     systems: {
@@ -259,7 +260,8 @@ const translations = {
       title: "Tous les projets",
       subtitle: "Six projets, filtrés par type.",
       back_home: "Retour à l'accueil",
-      more: "D'autres projets sont sur GitHub.",
+      more_title: "Code source sur GitHub",
+      more: "Le code source est sur GitHub.",
       github_cta: "GitHub"
     },
     systems: {
