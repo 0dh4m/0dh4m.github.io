@@ -64,8 +64,8 @@ const translations = {
       cat4: "Tools & Automation"
     },
     projects_filter: {
-      all: "All Projects (6)",
-      web: "Web & Real-Time (2)",
+      all: "All Projects (7)",
+      web: "Web & Real-Time (3)",
       desktop: "Desktop & Hardware (3)",
       ai: "Cybersecurity & AI (1)"
     },
@@ -103,7 +103,7 @@ const translations = {
     projects_page: {
       kicker: "Projects",
       title: "All projects",
-      subtitle: "Six projects, filtered by type.",
+      subtitle: "Seven projects, filtered by type.",
       back_home: "Back to Home",
       more_title: "Source code on GitHub",
       more: "Source code is on GitHub.",
@@ -219,8 +219,8 @@ const translations = {
       cat4: "Outils & Automatisation"
     },
     projects_filter: {
-      all: "Tous les projets (6)",
-      web: "Web & Temps Réel (2)",
+      all: "Tous les projets (7)",
+      web: "Web & Temps Réel (3)",
       desktop: "Desktop & Matériel (3)",
       ai: "Cybersécurité & IA (1)"
     },
@@ -258,7 +258,7 @@ const translations = {
     projects_page: {
       kicker: "Projets",
       title: "Tous les projets",
-      subtitle: "Six projets, filtrés par type.",
+      subtitle: "Sept projets, filtrés par type.",
       back_home: "Retour à l'accueil",
       more_title: "Code source sur GitHub",
       more: "Le code source est sur GitHub.",

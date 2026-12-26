@@ -359,7 +359,7 @@ body {
   font-weight: 800;
   color: var(--primary);
   line-height: 1.05;
-  letter-spacing: -0.6px;
+  letter-spacing: 0; /* negative spacing glued the words together in the PDF text */
   text-transform: uppercase;
 }
 

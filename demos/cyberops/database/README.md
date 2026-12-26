@@ -2,7 +2,7 @@
 
 This directory contains the production-grade SQL database schema and seeds for the **CyberOps Academy Platform**.
 
-- **File**: [`schema.sql`](file:///c:/Users/adamc/OneDrive/Desktop/AstronBot/cybersec_platform/database/schema.sql)
+- **File**: [`schema.sql`](schema.sql)
 - **Engine**: Fully compatible with PostgreSQL 14+, Supabase, Neon, AWS RDS, GCP Cloud SQL, or MySQL 8+ / MariaDB.
 
 ---
@@ -34,13 +34,13 @@ The database is structured into 12 normalized domains:
 1. Open **phpMyAdmin** in your browser (`http://localhost/phpmyadmin`).
 2. Select or create your database (e.g. `cyberops`).
 3. Click on the **Import** tab.
-4. Choose [`schema.sql`](file:///c:/Users/adamc/OneDrive/Desktop/AstronBot/cybersec_platform/database/schema.sql) (or copy-paste it directly into the **SQL** tab).
+4. Choose [`schema.sql`](schema.sql) (or copy-paste it directly into the **SQL** tab).
 5. Click **Go / Exécuter**. All 12 tables, indexes, views, and seed data will import cleanly with 0 errors.
 
 ### Option B: Supabase or Neon (Cloud PostgreSQL)
 1. Open your Supabase Dashboard or Neon Console.
 2. Navigate to the **SQL Editor** tab.
-3. Paste the contents of [`schema_postgres.sql`](file:///c:/Users/adamc/OneDrive/Desktop/AstronBot/cybersec_platform/database/schema_postgres.sql) and click **RUN**.
+3. Paste the contents of [`schema_postgres.sql`](schema_postgres.sql) and click **RUN**.
 
 ### Option C: Local PostgreSQL (CLI / psql)
 ```bash
