@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Adham Cherkaoui Eddeqaqi — Full-Stack Web & Desktop Developer CV</title>
   <meta name="description"
-    content="Executive CV of Adham Cherkaoui Eddeqaqi - Full-Stack Web & Desktop Software Developer specializing in PHP 8, C# .NET WPF, Node.js, and MySQL.">
-  <link rel="stylesheet" href="style.css?v=2026112701">
+    content="CV of Adham Cherkaoui Eddeqaqi - Full-Stack Web & Desktop Software Developer specializing in PHP 8, C# .NET WPF, Node.js, and MySQL.">
+  <link rel="stylesheet" href="style.css?v=2026122601">
 </head>
 
 <body>
@@ -158,6 +158,7 @@
                 <span class="skill-tag">Bootstrap 5</span>
                 <span class="skill-tag">RESTful APIs</span>
                 <span class="skill-tag">PWA</span>
+                <span class="skill-tag">Vite</span>
               </div>
             </div>
 
@@ -169,6 +170,7 @@
                 <span class="skill-tag">BCrypt / OWASP</span>
                 <span class="skill-tag">UML Modeling</span>
                 <span class="skill-tag">Inno Setup</span>
+                <span class="skill-tag">Selenium</span>
               </div>
             </div>
           </section>
@@ -264,7 +266,7 @@
         </aside>
 
         <!-- ==================== MAIN CONTENT (RIGHT) ==================== -->
-        <main class="cv-main">
+        <div class="cv-main">
 
           <!-- EXECUTIVE SUMMARY -->
           <section class="section" style="margin-bottom: 6px;">
@@ -299,13 +301,13 @@
                 <div class="exp-company">Lead developer · Web and desktop</div>
                 <ul class="exp-bullets">
                   <li class="exp-bullet">
-                    Built a web app (PHP 8, Tailwind CSS, JavaScript) and a Windows desktop client (C#, .NET, WPF) that share one MySQL database with role-based access.
+                    Built a web app (PHP 8, Tailwind CSS, JavaScript) and a Windows desktop client (C#, .NET, WPF) that share one MySQL database.
                   </li>
                   <li class="exp-bullet">
-                    Added <strong>Gemini 1.5 Flash</strong> for meal plans (BMR/TDEE) and 6-digit OTP verification through the <strong>OpenWA WhatsApp API</strong>.
+                    Added meal plans based on BMR/TDEE and fridge photos with the <strong>Gemini API</strong>, and 6-digit OTP verification through the <strong>OpenWA WhatsApp API</strong>.
                   </li>
                   <li class="exp-bullet">
-                    Packaged the desktop app with Inno Setup and used BCrypt for passwords, RFID check-in, and UML diagrams.
+                    Hashed passwords with BCrypt, designed the app with UML diagrams, and packaged the desktop client with Inno Setup.
                   </li>
                 </ul>
                 <div class="exp-tech-stack">
@@ -335,7 +337,7 @@
                     Built a PWA with synchronized playback over <strong>Socket.IO</strong> and peer-to-peer <strong>WebRTC</strong> voice rooms.
                   </li>
                   <li class="exp-bullet">
-                    Added drift correction (under 1.5 seconds), echo prevention, screen sharing, and MP4/HLS and YouTube playback.
+                    Resynced viewers who drift more than 1.5 seconds, and added echo cancellation, screen sharing, and MP4, HLS and YouTube playback.
                   </li>
                 </ul>
                 <div class="exp-tech-stack">
@@ -350,7 +352,36 @@
                 </div>
               </article>
 
-              <!-- Project 3: DualAudio Sync & DualLumi PRO -->
+              <!-- Project 3: NexCord -->
+              <article class="exp-card">
+                <div class="exp-header">
+                  <div class="exp-title-block">
+                    <h3 class="exp-title">NexCord — Community Chat Workspace</h3>
+                    <span class="exp-tag">Real-Time Web</span>
+                  </div>
+                  <span class="exp-date">2026</span>
+                </div>
+                <div class="exp-company">Full-stack developer · Personal project</div>
+                <ul class="exp-bullets">
+                  <li class="exp-bullet">
+                    Built a Discord-inspired workspace in vanilla JavaScript: servers, channels, direct messages, and roles with permissions.
+                  </li>
+                  <li class="exp-bullet">
+                    Connected it to a <strong>Socket.IO</strong> server with <strong>WebRTC</strong> voice, video and screen sharing, backed by 52 automated tests and a live browser demo.
+                  </li>
+                </ul>
+                <div class="exp-tech-stack">
+                  <span class="tech-label">Stack:</span>
+                  <span class="tech-pill">JavaScript ES6+</span>
+                  <span class="tech-pill">Vite</span>
+                  <span class="tech-pill">Socket.IO</span>
+                  <span class="tech-pill">WebRTC</span>
+                  <span class="tech-pill">Node.js</span>
+                  <span class="tech-pill">Express</span>
+                </div>
+              </article>
+
+              <!-- Project 4: DualAudio Sync & DualLumi PRO -->
               <article class="exp-card">
                 <div class="exp-header">
                   <div class="exp-title-block">
@@ -379,7 +410,7 @@
                 </div>
               </article>
 
-              <!-- Project 4: CyberOps Academy -->
+              <!-- Project 5: CyberOps Academy -->
               <article class="exp-card">
                 <div class="exp-header">
                   <div class="exp-title-block">
@@ -394,12 +425,13 @@
                     Built a security learning platform with CTF exercises, a MITRE ATT&amp;CK matrix, browser labs (crypto, SQL injection, packet inspection), and an AI helper.
                   </li>
                   <li class="exp-bullet">
-                    Used a PostgreSQL schema, session-based login, and Docker.
+                    Added an optional PHP/MySQL backend with BCrypt accounts, a PostgreSQL schema, and a Docker setup.
                   </li>
                 </ul>
                 <div class="exp-tech-stack">
                   <span class="tech-label">Stack:</span>
                   <span class="tech-pill">PHP 8</span>
+                  <span class="tech-pill">MySQL</span>
                   <span class="tech-pill">PostgreSQL</span>
                   <span class="tech-pill">CTF Engine</span>
                   <span class="tech-pill">MITRE ATT&amp;CK</span>
@@ -408,26 +440,29 @@
                 </div>
               </article>
 
-              <!-- Project 5: Business Management Systems (Hospitality & Pharmacy) -->
+              <!-- Project 6: Guest House Management System -->
               <article class="exp-card">
                 <div class="exp-header">
                   <div class="exp-title-block">
-                    <h3 class="exp-title">Business Management Systems (Hospitality &amp; Pharmacy)</h3>
-                    <span class="exp-tag">Internship &amp; Client Work</span>
+                    <h3 class="exp-title">Guest House Management System</h3>
+                    <span class="exp-tag">Internship</span>
                   </div>
                   <span class="exp-date">2025 – 2026</span>
                 </div>
-                <div class="exp-company">Full-stack developer · Internship and client work</div>
+                <div class="exp-company">Full-stack developer · SARL HIND ET PIERRE, Rabat</div>
                 <ul class="exp-bullets">
                   <li class="exp-bullet">
-                    <strong>Guest House System (Internship):</strong> a PHP/MySQL app for rooms, bookings, guests and invoices.
+                    Built a PHP/MySQL back office for rooms, guests, bookings and printable invoices in MAD.
+                  </li>
+                  <li class="exp-bullet">
+                    Prevented double bookings with date-overlap checks and PDO transactions.
                   </li>
                 </ul>
                 <div class="exp-tech-stack">
                   <span class="tech-label">Stack:</span>
                   <span class="tech-pill">PHP OOP</span>
-                  <span class="tech-pill">C# .NET</span>
                   <span class="tech-pill">MySQL</span>
+                  <span class="tech-pill">PDO</span>
                   <span class="tech-pill">Bootstrap 5</span>
                 </div>
               </article>
@@ -435,7 +470,7 @@
             </div>
           </section>
 
-        </main>
+        </div>
       </div>
 
       

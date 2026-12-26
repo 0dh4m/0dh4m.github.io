@@ -4,6 +4,22 @@
 const projectsData = [
 
   {
+    id: "nexcord",
+    category: "web",
+    icon: "bi-chat-dots",
+    gradient: "g3",
+    tag: { en: "Community chat app", fr: "Application de chat communautaire" },
+    title: { en: "NexCord", fr: "NexCord" },
+    desc: {
+      en: "A Discord-inspired workspace in vanilla JavaScript: servers, channels, direct messages, roles, and WebRTC voice and screen sharing. The preview runs in the browser with simulated members; the full version uses a Socket.IO server.",
+      fr: "Un espace inspiré de Discord en JavaScript pur : serveurs, salons, messages privés, rôles, voix et partage d'écran WebRTC. L'aperçu tourne dans le navigateur avec des membres simulés ; la version complète utilise un serveur Socket.IO."
+    },
+    tech: ["JavaScript", "Vite", "Socket.IO", "WebRTC", "Node.js"],
+    demo: "demos/nexcord/index.html",
+    github: "https://github.com/0dh4m/nexcord"
+  },
+
+  {
     id: "watch-together",
     category: "web",
     icon: "bi-film",

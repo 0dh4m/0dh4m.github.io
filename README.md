@@ -21,7 +21,7 @@ Web apps, Windows desktop tools and real-time features. The site uses a Moroccan
 - **Horseshoe-arch portrait**: a custom SVG built from zellige geometry and an AC monogram.
 - **Interactive zellige canvas**: a lightweight 2D particle field in the site palette, with reduced-motion support.
 - **Four system case studies**: Watch Together, DualAudio Sync, DualLumi PRO and Hotel Management, each with its signal path and constraints.
-- **Six projects on the home page** and the same six in the filterable directory on `projects.html`.
+- **Six projects on the home page** and seven in the filterable directory on `projects.html`, which adds NexCord.
 - **Bilingual English / French** content with a persistent language switch.
 - **No build step**: static HTML, CSS and vanilla JavaScript, deployed with GitHub Pages.
 
@@ -47,6 +47,7 @@ Every preview is a static build under `demos/` and opens in a new tab:
 | Preview | Path | Project |
 | :--- | :--- | :--- |
 | Watch Together | `demos/watch-together/` | Synchronized media room |
+| NexCord | `demos/nexcord/` | Community chat workspace |
 | CyberOps Academy | `demos/cyberops/` | Cybersecurity study platform |
 | Happy Gym PRO | `demos/hmp/home.html` | Nutrition and meal planning |
 | DualAudio Sync | `demos/dualaudio/` | Windows audio routing controller |
@@ -62,7 +63,7 @@ Some previews are interface simulations. Each project README says what works and
 ```text
 0dh4m.github.io/
 ├── index.html                  # Home: hero, about, skills, systems, six projects, contact
-├── projects.html               # Filterable directory of six projects
+├── projects.html               # Filterable directory of seven projects
 ├── cv_en.html                  # English web CV
 ├── cv_fr.html                  # French web CV
 ├── assets/
